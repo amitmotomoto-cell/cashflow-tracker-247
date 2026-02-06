@@ -47,8 +47,8 @@ export default function Layout({ children }) {
       <aside className={`fixed lg:static inset-y-0 left-0 z-50 flex flex-col bg-white border-r border-slate-200 transition-all duration-200 ${collapsed ? 'w-16' : 'w-60'} ${mobileOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}`}>
         {/* Logo */}
         <div className={`flex items-center gap-3 px-4 py-4 border-b border-slate-200 ${collapsed ? 'justify-center' : ''}`}>
-          <img src={LOGO_URL} alt="Digamber Finance" className="h-9 w-9 rounded-sm object-contain bg-slate-900 p-0.5" />
-          {!collapsed && <span className="font-heading font-bold text-sm text-slate-800 tracking-tight">Digamber Finance</span>}
+          <img src={LOGO_URL} alt="Digamber Finance" className={`${collapsed ? 'h-8 w-8' : 'h-9'} rounded-sm object-contain bg-slate-900 p-1`} />
+          {!collapsed && <span className="font-heading font-bold text-sm text-slate-800 tracking-tight leading-tight">Digamber<br/><span className="text-[10px] font-medium text-slate-400 uppercase tracking-widest">Finance</span></span>}
         </div>
 
         {/* Nav */}
