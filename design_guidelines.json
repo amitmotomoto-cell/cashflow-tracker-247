@@ -1,0 +1,140 @@
+{
+  "brand_identity": {
+    "name": "Digamber Finance",
+    "emotional_tone": "Trustworthy, Precision, Efficient, Secure",
+    "visual_style": "Clean, Data-Dense, High-Contrast Swiss-Fintech",
+    "theme_preference": "light"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Public Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl font-bold tracking-tight",
+      "h2": "text-3xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold",
+      "body_lg": "text-lg leading-relaxed",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm font-medium",
+      "tiny": "text-xs font-semibold tracking-wide uppercase"
+    },
+    "usage": {
+      "headings": "Use Manrope for all section titles and page headers. Letter-spacing tight.",
+      "numbers": "CRITICAL: Use JetBrains Mono for ALL currency, balances, and tabular numerical data. Right-align all numbers.",
+      "body": "Use Public Sans for labels, paragraphs, and general text."
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#E91E63",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F1F5F9",
+      "secondary_foreground": "#0F172A",
+      "background": "#FFFFFF",
+      "foreground": "#0F172A",
+      "muted": "#F8FAFC",
+      "muted_foreground": "#64748B",
+      "accent": "#FDF2F8",
+      "accent_foreground": "#BE185D",
+      "border": "#E2E8F0",
+      "input": "#E2E8F0",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "destructive": "#EF4444"
+    },
+    "gradients": {
+      "login_overlay": "linear-gradient(to right, rgba(233, 30, 99, 0.9), rgba(15, 23, 42, 0.8))"
+    },
+    "semantic": {
+      "brand_accent": "Use Pink/Magenta (#E91E63) strictly for: Primary Buttons, Active States, Key Metrics (if positive/highlighted), and Logo elements.",
+      "data_grid": "Use striped rows (even: bg-white, odd: bg-slate-50). Hover: bg-slate-100."
+    }
+  },
+  "layout_system": {
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8",
+      "component_gap": "gap-4",
+      "border_radius": "rounded-sm"
+    },
+    "grid_modes": {
+      "dashboard": "Bento Grid Mode B (High Density): grid-cols-1 md:grid-cols-3 lg:grid-cols-4. Gap-4. Full height children.",
+      "forms": "grid-cols-1 md:grid-cols-2 gap-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#E91E63] hover:bg-[#D81B60] text-white shadow-md rounded-sm font-medium px-6 py-2 transition-all active:scale-95",
+      "secondary": "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-slate-900 rounded-sm font-medium px-4 py-2",
+      "ghost": "hover:bg-pink-50 text-slate-600 hover:text-pink-700 rounded-sm"
+    },
+    "cards": {
+      "style": "bg-white border border-slate-200 shadow-sm rounded-sm p-6 hover:shadow-md transition-shadow duration-200",
+      "dashboard_tile": "flex flex-col justify-between h-full border-l-4 border-l-[#E91E63]"
+    },
+    "tables": {
+      "wrapper": "border rounded-sm overflow-hidden",
+      "header": "bg-slate-50 border-b border-slate-200 text-slate-500 text-xs uppercase tracking-wider font-semibold py-3 px-4 text-left",
+      "row": "border-b border-slate-100 hover:bg-slate-50 transition-colors last:border-0",
+      "cell": "py-3 px-4 text-sm text-slate-700 tabular-nums font-mono"
+    },
+    "inputs": {
+      "style": "h-10 rounded-sm border-slate-300 focus:border-[#E91E63] focus:ring-[#E91E63] bg-white"
+    }
+  },
+  "assets": {
+    "logo_url": "https://customer-assets.emergentagent.com/job_cashflow-tracker-247/artifacts/4hdxkv33_hd-logo.png",
+    "login_bg_url": "https://images.unsplash.com/photo-1747467327020-fb3a0225a70f?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, size 18-20px for UI, 24px for Navigation."
+    }
+  },
+  "page_specifics": {
+    "login": {
+      "layout": "Split screen. Left: 40% Branding/Image with Gradient Overlay. Right: 60% Clean White Form.",
+      "elements": "Brand Logo large on left. 'Welcome Back' typography on right."
+    },
+    "dashboard": {
+      "layout": "Sidebar Navigation (Collapsible). Main Content Area with Header (Breadcrumbs + User Profile).",
+      "widgets": [
+        "Opening Cash (Big Number)",
+        "Today's Collection (Big Number + Green Indicator)",
+        "Deposits (Big Number)",
+        "Closing Balance (Highlighted Card)"
+      ]
+    },
+    "day_book": {
+      "structure": "Tabs: Collections | Deposits | Payments | Denominations",
+      "collections_grid": "Expandable Rows (Accordion). Parent Row: Branch/Agent summary. Child Rows: Individual Vouchers.",
+      "denomination_grid": "Fixed columns: Note Value (2000, 500, 200, 100...), Count Input, Total Calculation (Auto-update)."
+    }
+  },
+  "visual_enhancers": {
+    "borders": "Use 'Grid Borders' style: 1px subtle borders (slate-200) to define areas. Avoid heavy shadows.",
+    "status_indicators": {
+      "green": "bg-emerald-100 text-emerald-700 border border-emerald-200 rounded-full px-2 py-0.5 text-xs font-medium",
+      "amber": "bg-amber-100 text-amber-800 border border-amber-200 rounded-full px-2 py-0.5 text-xs font-medium",
+      "red": "bg-rose-100 text-rose-700 border border-rose-200 rounded-full px-2 py-0.5 text-xs font-medium"
+    }
+  },
+  "instructions_to_main_agent": {
+    "tech_stack": "React (JS/JSX), Tailwind CSS, Shadcn UI, Recharts, Lucide React",
+    "file_structure_note": "You are using .js/.jsx files. Do not use TypeScript syntax.",
+    "universal_guidelines": [
+      "Use 'Manrope' for all headings and 'JetBrains Mono' for all financial data.",
+      "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+      "Don't make generic centered layouts. Use grids and alignment.",
+      "Create depth through layered design elements with z-index hierarchy.",
+      "Use glass-morphism effects with backdrop filters (12-24px blur) only for sticky headers/modals.",
+      "You MUST NOT apply universal transition (transition: all). Use specific transitions (e.g., transition-colors).",
+      "NEVER use AI assistant Emoji characters like 🤖 etc.",
+      "Every interaction needs micro-animations - hover states, transitions.",
+      "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+      "All interactive elements MUST include a 'data-testid' attribute (kebab-case)."
+    ],
+    "tailwind_updates": "Update tailwind.config.js to include the specific colors (magenta primary) and borderRadius (sm). Update index.css css variables for root colors."
+  }
+}
