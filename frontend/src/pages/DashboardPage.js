@@ -145,9 +145,13 @@ export default function DashboardPage() {
                   <td className={`py-3 px-4 text-right font-mono-num ${r.diff_amount !== 0 ? 'text-rose-600 font-semibold' : 'text-slate-400'}`}>{fmt(r.diff_amount)}</td>
                   <td className="py-3 px-4 text-center"><StatusBadge status={r.status} /></td>
                   <td className="py-3 px-4 text-center">
-                    <Button variant="ghost" size="sm" onClick={() => navigate(`/daybooks/${r.id}`)} data-testid={`view-daybook-${r.id}`} className="text-[#E91E63] hover:bg-pink-50">
+                    <button
+                      onClick={() => navigate(`/daybooks/${r.id}`)}
+                      data-testid={`view-daybook-${i}`}
+                      className="inline-flex items-center p-1.5 text-[#E91E63] hover:bg-pink-50 rounded-sm transition-colors"
+                    >
                       <Eye size={15} />
-                    </Button>
+                    </button>
                   </td>
                 </tr>
               ))}
