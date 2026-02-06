@@ -7,7 +7,7 @@ import {
   ChevronLeft, ChevronRight, LogOut, Menu
 } from 'lucide-react';
 
-const LOGO_URL = "https://customer-assets.emergentagent.com/job_cashflow-tracker-247/artifacts/4hdxkv33_hd-logo.png";
+const LOGO_URL = "https://customer-assets.emergentagent.com/job_cashflow-tracker-247/artifacts/ig9pu1ay_hd-logo.png";
 
 const navItems = [
   { path: '/dashboard', label: 'Dashboard', icon: LayoutDashboard, roles: ['ADMIN', 'HO', 'AUDITOR', 'BRANCH_USER'] },
