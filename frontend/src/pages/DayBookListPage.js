@@ -116,9 +116,13 @@ export default function DayBookListPage() {
                   <td className="py-3 px-4 text-center"><StatusBadge status={d.status} /></td>
                   <td className="py-3 px-4 text-center">{d.locked ? <span className="text-xs text-slate-400">Locked</span> : <span className="text-xs text-emerald-500">Open</span>}</td>
                   <td className="py-3 px-4 text-center">
-                    <Button variant="ghost" size="sm" onClick={() => navigate(`/daybooks/${d.id}`)} data-testid={`view-db-${d.id}`} className="text-[#E91E63] hover:bg-pink-50">
-                      <Eye size={15} className="mr-1" /> View
-                    </Button>
+                    <button
+                      onClick={() => navigate(`/daybooks/${d.id}`)}
+                      data-testid={`view-db-${i}`}
+                      className="inline-flex items-center gap-1 px-3 py-1.5 text-sm font-medium text-[#E91E63] hover:bg-pink-50 rounded-sm transition-colors"
+                    >
+                      <Eye size={15} /> View
+                    </button>
                   </td>
                 </tr>
               ))}
